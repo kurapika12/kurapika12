@@ -4,6 +4,8 @@
   <img height="450" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMm44dGdkdjE1eWx6ZmZhaXc1dW1yb2o4bXo0ZXJ3MGpmNzlveHV4OSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ue71cDTp3HRKg/giphy.gif"  />
 </div>
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=kurapika12&theme=cobalt&border_radius=10&timezone=UTC%2B08%3A00&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
